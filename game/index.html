@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="WRECKYARD — a 2D physics sandbox game: build bridges, towers and vehicles from beams, girders, ropes, wheels and balloons, then test them against gravity and a wrecking ball.">
+<title>WRECKYARD — Build it. Break it. Beat the goal.</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header id="hud">
+  <div id="hud-title">WRECKYARD · Build it. Break it. Beat the goal.</div>
+  <div id="hud-goal">GOAL: SPAN THE GAP — Bridge the gap, hold 5s · 1,240 pts</div>
+  <div id="hud-score">SCORE 0</div>
+  <div id="hud-parts">0 parts</div>
+</header>
+<canvas id="game"></canvas>
+<nav id="toolbar" aria-label="Build toolbar"></nav>
+<div id="hud-caption">Pick a part, drag on the canvas to build — then TEST it. Press DROP BALL to attack your build.</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>

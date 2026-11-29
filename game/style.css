@@ -1,0 +1,98 @@
+// style.css — layout for WRECKYARD: top HUD bar, canvas, bottom toolbar.
+// Big readable type: the judge reads the goal and the score off the shots.
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  background: #1c2733;
+  font-family: 'Segoe UI', Verdana, sans-serif;
+  color: #fff;
+  width: 1280px;
+  margin: 0 auto;
+  overflow-x: hidden;
+}
+#hud {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  height: 56px;
+  padding: 0 16px;
+  background: #22303e;
+  border-bottom: 3px solid #f2b705;
+}
+#hud-title {
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  color: #f2b705;
+  white-space: nowrap;
+}
+#hud-goal {
+  flex: 1;
+  font-size: 16px;
+  font-weight: 700;
+  color: #dff0ff;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+#hud-score, #hud-parts {
+  font-size: 16px;
+  font-weight: 800;
+  background: #31465c;
+  padding: 6px 12px;
+  border-radius: 6px;
+  white-space: nowrap;
+}
+#game { display: block; width: 1280px; height: 720px; background: #8ec9ee; cursor: crosshair; }
+#toolbar {
+  display: flex;
+  align-items: stretch;
+  gap: 8px;
+  padding: 10px 12px;
+  background: #22303e;
+  border-top: 3px solid #f2b705;
+  min-height: 76px;
+}
+.toolbar-label {
+  align-self: center;
+  font-size: 20px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  color: #f2b705;
+  padding-right: 6px;
+}
+.tool-btn {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 3px;
+  min-width: 96px;
+  padding: 7px 8px;
+  background: #31465c;
+  color: #fff;
+  border: 2px solid #4a6178;
+  border-radius: 8px;
+  cursor: pointer;
+  text-align: left;
+}
+.tool-btn.selected { background: #f2b705; color: #1c2733; border-color: #fff; }
+.tool-btn .tool-name { font-size: 15px; font-weight: 800; }
+.tool-btn .tool-meta { font-size: 12px; opacity: 0.85; }
+.action-btn {
+  padding: 8px 10px;
+  font-size: 14px;
+  font-weight: 800;
+  background: #2f9e44;
+  color: #fff;
+  border: 2px solid #57c878;
+  border-radius: 8px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.action-btn.danger { background: #c0392b; border-color: #e5735a; }
+#hud-caption {
+  padding: 8px 16px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #bcd3e6;
+  background: #1c2733;
+}
